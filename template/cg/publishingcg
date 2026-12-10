@@ -1,0 +1,21 @@
+{% set shorttype = 'cg' %}
+
+We are delighted to welcome you to the W3C Publishing Community Group!
+
+Our community thrives on collaboration, open discussion and a shared commitment to advancing the digital publishing ecosystem. Members engage in thoughtful conversations about topics such as accessibility, emerging standards, content authenticity, and innovative reading experiences.
+
+You can find topics and join links for our plenary sessions on [the calendar](https://www.w3.org/groups/{{ shorttype }}/{{ group.shortname }}/calendar/) — make sure to add it to your preferred agenda solution. Our minutes and working documents are hosted on [github pages](https://w3c-cg.github.io/publishingcg), and the repository offers an asynchronous way to work through [Issues](https://github.com/w3c-cg/publishingcg/issues).
+
+We also host several task forces that explore key topics in more depth, including accessibility and anti-counterfeiting. A new task force on digital comics will launch soon. We always welcome new initiatives when there is community interest.
+
+To help us get to know you better, please tell us a little about your background and any specific topics you would like to explore with the group.
+
+All participants in the {{ group.name }} are expected to behave in accordance with the W3C Code of Conduct:
+  https://www.w3.org/policies/code-of-conduct/
+
+If you have not already done so, please link your GitHub account to your W3C account using:
+  https://www.w3.org/users/myprofile/connectedaccounts/
+
+If you have any questions or concerns, please reach out directly to the {{ group.name }} chairs and team contacts (in Cc of this message).
+
+Welcome to the community!
