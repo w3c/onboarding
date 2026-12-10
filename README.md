@@ -22,3 +22,5 @@ It is also possible to include links e.g.:
 - IPR status page: `{{ group._links.pp-status.href }}`, e.g. "https://www.w3.org/groups/wg/css/ipr/"
 
 Of course you may use completely basic URLs without any Twig code at all!
+
+The email is sent as text/plain, so HTML or Markdown will probably not (and should not) be interpreted by receivers' mail user agents.
